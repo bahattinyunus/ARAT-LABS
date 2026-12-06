@@ -151,3 +151,7 @@ Katkı sağlamak için bir **Pull Request (PR)** açabilir veya karşılaştığ
 <div align="center">
   <p><b>Arat Labs Enterprise</b> © 2026 | <i>Geleceği Bugünden İnşa Ediyoruz.</i></p>
 </div>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
