@@ -152,10 +152,12 @@ Katkı sağlamak için bir **Pull Request (PR)** açabilir veya karşılaştığ
   <p><b>Arat Labs Enterprise</b> © 2026 | <i>Geleceği Bugünden İnşa Ediyoruz.</i></p>
 </div>
 
+---
+
 <!-- ARAT-DYNAMICS-BRAND -->
 <p align="center">
   <a href="https://github.com/ARAT-DYNAMICS">
-    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Software & Open Source" />
+    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Arat Dynamics" />
   </a>
 </p>
 
